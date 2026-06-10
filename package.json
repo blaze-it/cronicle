@@ -55,7 +55,7 @@
 		"pixl-server-web": "^2.0.0",
 		"pixl-tools": "^1.1.1",
 		"pixl-webapp": "^2.0.2",
-		"shell-quote": "1.7.3",
+		"shell-quote": "1.8.4",
 		"socket.io": "4.8.0",
 		"socket.io-client": "4.7.5",
 		"uglify-js": "3.14.3",
